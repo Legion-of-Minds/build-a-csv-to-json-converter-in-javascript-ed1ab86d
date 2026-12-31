@@ -1,0 +1,18 @@
+{
+  "steps": [
+    {
+      "title": "Implement the CSV parser",
+      "needs": "ai",
+      "work": "Write a dependency-free Node.js module, csv-to-json.cjs, exporting { csvToJson }. The function accepts a CSV string and returns an array of objects keyed by the first row, preserving field values as strings. Parse quoted fields, doubled quotes, embedded commas and line breaks, CRLF and LF record separators, empty fields, and a final record without a newline. Define and document behavior for empty input, malformed quoting, duplicate headers, and rows with the wrong number of fields.",
+      "uses": []
+    },
+    {
+      "title": "Write tests and usage instructions",
+      "needs": "ai",
+      "work": "Using the implementation from step 1, write a separate Node.js test file using node:test and node:assert/strict. Check ordinary rows, quoted commas, doubled quotes, embedded line breaks, CRLF, empty fields, a final record without a newline, and the documented error behavior. Provide file names, the test command, and a runnable example that reads a UTF-8 CSV file and prints JSON with JSON.stringify. Do not claim the tests were run.",
+      "uses": [
+        1
+      ]
+    }
+  ]
+}
